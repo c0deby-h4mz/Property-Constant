@@ -10,8 +10,8 @@ trait Produk{
     private int $harga;
     private int $stok;
    
-
-    //constant
+    //Constant
+    public const PAJAK = 0.11;
     public function __construct() {
         
     }
@@ -61,7 +61,7 @@ trait Produk{
 
     
     public function pajak() {
-        return self::PAJAK * 100; //11%
+        return self::PAJAK * 100; 
     }
 
     public function total (){
